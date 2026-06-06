@@ -6,7 +6,7 @@ function App() {
 
   useEffect(() => {
     axios
-      .get("https://mern-deployment-demo.onrender.com")
+      .get("https://mern-deployment-demo.onrender.com/api/message")
       .then((res) => {
         setMessage(res.data.message);
       })
