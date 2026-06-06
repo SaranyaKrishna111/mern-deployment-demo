@@ -18,6 +18,10 @@ app.get("/api/message", (req, res) => {
   });
 });
 
+app.get("/", (req, res) => {
+  res.send("Backend API Running!");
+});
+
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
