@@ -6,7 +6,7 @@ function App() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/message")
+      .get("https://mern-deployment-demo.onrender.com")
       .then((res) => {
         setMessage(res.data.message);
       })
@@ -24,3 +24,6 @@ function App() {
 }
 
 export default App;
+
+
+
